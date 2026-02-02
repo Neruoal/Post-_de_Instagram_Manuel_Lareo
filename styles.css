@@ -1,0 +1,86 @@
+body {
+    background-color: rgb(211, 211, 211);
+    font-family: "Roboto";
+
+}
+
+.post {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    background-color: white;
+
+}
+
+.head {
+
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: flex-start;
+    margin: 5px 10px;
+}
+
+.html5 {
+    font-size: 1.7em;
+    margin-right: 10px;
+}
+
+.title {
+    padding-top: 1px;
+    width: 98%;
+    align-self: center;
+    font-size: 1em;
+}
+
+.puntos {
+    font-size: 1.2em;
+    padding-top: 1px;
+}
+
+.puntos :hover{
+    color: grey;
+}
+
+img {
+    width: 100%;
+}
+
+.foot {
+    display: flex;
+    flex-direction: column;
+    margin: 5px 10px;
+}
+
+.logos {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.like {
+    font-size: 1.3em;
+    margin-right: 5px;
+}
+
+.message {
+    font-size: 1.3em;
+    margin-right: 5px;
+}
+.send {
+    width: 95%;
+    font-size: 1.3em;
+    margin-right: 5px;
+}
+.save {
+    font-size: 1.3em;
+    
+}
+.logos :hover {
+    color: grey
+}
+
+.texto { 
+    margin-top: 5px;
+}
